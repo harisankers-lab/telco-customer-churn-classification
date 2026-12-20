@@ -97,7 +97,7 @@ The following results were obtained from the implemented models:
 | Model | Training Accuracy | Testing Accuracy |
 |---|---:|---:|
 | Logistic Regression | 75.99% | 70.79% |
-| KNN (k=5) | 52.34% | 68.66% |
+| KNN (k=27) | 52.34% | 68.66% |
 | Decision Tree | 77.97% | 72.85% |
 
 ### Evaluation Insights
@@ -108,7 +108,7 @@ Achieved a churn recall of 0.78 and an F1-score of 0.59, making it the strongest
 
 **K-Nearest Neighbors**
 
-The optimal K was selected as 5 using validation F1-score. However, its test performance showed poor churn identification, with a recall of 0.0428.
+The optimal K was selected as 27 using validation F1-score. However, its test performance showed poor churn identification, with a recall of 0.0428.
 
 **Decision Tree**
 
